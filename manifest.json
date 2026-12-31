@@ -1,0 +1,31 @@
+{
+  "name": "SIPAT - Toko Aneka Jatirogo",
+  "short_name": "SIPAT",
+  "description": "Sistem Pantau Absensi & Transaksi Potongan",
+  "lang": "id",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ebe0ff",
+  "theme_color": "#e6dbff",
+  "icons": [
+    {
+      "src": "ikon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "ikon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "ikon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
